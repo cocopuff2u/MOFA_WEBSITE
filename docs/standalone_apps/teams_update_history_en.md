@@ -12,7 +12,7 @@ outline: [2, 3]
   </div>
 </div>
 <div class="mofa-feed-meta">
-  <span class="mofa-feed-updated"><i></i>Updated December 01, 2026 12:27 AM EST</span>
+  <span class="mofa-feed-updated"><i></i>Updated December 01, 2026 08:06 PM EST</span>
   <span class="mofa-feed-source">Source: <a class="mofa-chip outline" href="https://learn.microsoft.com/en-us/officeupdates/teams-app-versioning" target="_blank" rel="noopener">Microsoft Teams app versioning</a></span>
   <span class="mofa-feed-raw">Raw feed:
     <a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/teams_update_history.xml" target="_blank" rel="noopener">XML</a><a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/teams_update_history.yaml" target="_blank" rel="noopener">YAML</a><a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/teams_update_history.json" target="_blank" rel="noopener">JSON</a>
@@ -562,9 +562,9 @@ The current Teams client for macOS (bundle ID `com.microsoft.teams2`). Each buil
 
 Teams for iPhone and iPad. Updates are delivered through the App Store, so there are no installer packages.
 
-**Latest:** `8.15.0 (100772026152401)` <span class='extra-small'>August 24, 2026</span>
+**Latest:** `8.21.1 (100772026212702)` <span class='extra-small'>November 23, 2026</span>
 
-::: details Version history (130 builds)
+::: details Version history (147 builds)
 <table class="shrink-table">
   <thead>
     <tr>
@@ -575,6 +575,108 @@ Teams for iPhone and iPad. Updates are delivered through the App Store, so there
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>2026</td>
+      <td>November 23</td>
+      <td>8.21.1 (100772026212702)</td>
+      <td>2026.40.01.15</td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>November 21</td>
+      <td>8.21.0 (100772026212501)</td>
+      <td>2026.40.01.15</td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>November 18</td>
+      <td>8.20.1 (100772026203301)</td>
+      <td>2026.33.01.16</td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>November 07</td>
+      <td>8.20.0 (100772026202402)</td>
+      <td>2026.33.01.15</td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>November 05</td>
+      <td>8.19.3 (100772026193601)</td>
+      <td>2026.33.01.15</td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>October 30</td>
+      <td>8.19.2 (100772026193101)</td>
+      <td>2026.33.01.15</td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>October 23</td>
+      <td>8.19.1 (100772026192401)</td>
+      <td>2026.33.01.15</td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>October 22</td>
+      <td>8.19.0 (100772026192302)</td>
+      <td>2026.33.01.10</td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>October 17</td>
+      <td>8.18.2 (100772026183301)</td>
+      <td>2026.33.01.10</td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>October 15</td>
+      <td>8.18.1 (100772026183101)</td>
+      <td>2026.33.01.10</td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>October 09</td>
+      <td>8.18.0 (100772026182505)</td>
+      <td>2026.33.01.10</td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>September 30</td>
+      <td>8.17.1 (100772026173601)</td>
+      <td>2026.29.01.14</td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>September 23</td>
+      <td>8.17.0 (100772026172901)</td>
+      <td>2026.29.01.14</td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>September 17</td>
+      <td>8.16.3 (100772026163601)</td>
+      <td>2026.29.01.14</td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>September 12</td>
+      <td>8.16.2 (100772026163102)</td>
+      <td>2026.29.01.14</td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>September 09</td>
+      <td>8.16.1 (100772026162903)</td>
+      <td>2026.29.01.14</td>
+    </tr>
+    <tr>
+      <td>2026</td>
+      <td>September 03</td>
+      <td>8.16.0 (100772026162301)</td>
+      <td>2026.29.01.13</td>
+    </tr>
     <tr>
       <td>2026</td>
       <td>August 24</td>
