@@ -6,6 +6,7 @@ import HeroArt from './components/HeroArt.vue'
 import LatestVersions from './components/LatestVersions.vue'
 import MofaMark from './components/MofaMark.vue'
 import PackageJump from './components/PackageJump.vue'
+import MauProfileGenerator from './components/MauProfileGenerator.vue'
 import './style.css'
 
 export default {
@@ -20,5 +21,6 @@ export default {
   enhanceApp({ app }) {
     app.component('LatestVersions', LatestVersions)
     app.component('MofaMark', MofaMark)
+    app.component('MauProfileGenerator', MauProfileGenerator)
   }
 } satisfies Theme

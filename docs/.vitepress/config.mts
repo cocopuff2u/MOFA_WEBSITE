@@ -213,6 +213,7 @@ export default defineConfig({
           { text: 'Microsoft Office Repair Tools', link: '/macos_tools/microsoft_office_repair_tools' },
           { text: 'App Icons', link: '/macos_tools/app_icons' },
           { text: 'Community Scripts', link: '/macos_tools/community_scripts' },
+          { text: 'AutoUpdate Profile Generator', link: '/macos_tools/mau_profile_generator' },
           { text: 'Preconfigured Profiles', link: '/macos_tools/preconfigured_profiles',
             collapsed: true,
             items: [
