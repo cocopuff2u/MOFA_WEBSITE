@@ -13,7 +13,7 @@ packageOutline: true
   </div>
 </div>
 <div class="mofa-feed-meta">
-  <span class="mofa-feed-updated"><i></i>Updated December 04, 2026 10:19 PM EST</span>
+  <span class="mofa-feed-updated"><i></i>Updated December 05, 2026 07:54 AM EST</span>
   <span class="mofa-feed-source">Source: <a class="mofa-chip outline" href="https://support.microsoft.com/en-us/office/onedrive-release-notes-845dcf18-f921-435e-bf28-4e24b95e5fc0#OSVersion=Mac" target="_blank" rel="noopener">Release notes</a><a class="mofa-chip outline" href="https://learn.microsoft.com/en-us/sharepoint/sync-client-update-process" target="_blank" rel="noopener">How rings work</a></span>
   <span class="mofa-feed-raw">Raw feed:
     <a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/macos_standalone_onedrive_all.xml" target="_blank" rel="noopener">XML</a><a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/macos_standalone_onedrive_all.yaml" target="_blank" rel="noopener">YAML</a><a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/macos_standalone_onedrive_all.json" target="_blank" rel="noopener">JSON</a>
@@ -42,7 +42,7 @@ packageOutline: true
 <table class="mofa-dl mofa-rings">
 <thead><tr><th>Ring</th><th>Version</th><th>Date</th><th>Download</th></tr></thead>
 <tbody>
-<tr><td><a id="pkg-links-official-download" class="pkg-anchor" data-label="Official download"></a><img src="/images/2025/OneDrive.webp" alt="" loading="lazy" /><b>Official download</b><span class="sub">What Microsoft's public <em>Download OneDrive for Mac</em> link serves. Often lags Production.</span></td><td><code>26.213.1101.0006</code></td><td title="Released to the Production ring on this date, per Microsoft&#x27;s release notes">November 20, 2026</td><td><a class="mofa-chip" href="https://oneclient.sfx.ms/Mac/Installers/26.213.1101.0006/universal/OneDrive.pkg">Download<span class="ext"> .pkg</span></a><a class="mofa-chip outline" href="https://oneclient.sfx.ms/Mac/Installers/26.213.1101.0006/OneDrive.pkg" title="Intel-only package">Intel</a></td></tr>
+<tr><td><a id="pkg-links-official-download" class="pkg-anchor" data-label="Official download"></a><img src="/images/2025/OneDrive.webp" alt="" loading="lazy" /><b>Official download</b><span class="sub">What Microsoft's public <em>Download OneDrive for Mac</em> link serves. Often lags Production.</span></td><td><code>26.213.1101.0009</code></td><td title="Released to the Production ring on this date, per Microsoft&#x27;s release notes">December 2, 2026</td><td><a class="mofa-chip" href="https://oneclient.sfx.ms/Mac/Installers/26.213.1101.0009/universal/OneDrive.pkg">Download<span class="ext"> .pkg</span></a><a class="mofa-chip outline" href="https://oneclient.sfx.ms/Mac/Installers/26.213.1101.0009/OneDrive.pkg" title="Intel-only package">Intel</a></td></tr>
 <tr><td><a id="pkg-links-in-app-updater" class="pkg-anchor" data-label="In-app updater"></a><img src="/images/2025/OneDrive.webp" alt="" loading="lazy" /><b>In-app updater</b><span class="sub">What OneDrive.app on macOS 15 or newer checks. Runs ahead of Production during a rollout.</span></td><td><code>26.213.1101.0009</code></td><td title="Released to the Production ring on this date, per Microsoft&#x27;s release notes">December 2, 2026</td><td><a class="mofa-chip" href="https://oneclient.sfx.ms/Mac/Installers/26.213.1101.0009/universal/OneDrive.pkg">Download<span class="ext"> .pkg</span></a><a class="mofa-chip outline" href="https://oneclient.sfx.ms/Mac/Installers/26.213.1101.0009/OneDrive.pkg" title="Intel-only package">Intel</a></td></tr>
 </tbody>
 </table>
@@ -97,7 +97,7 @@ packageOutline: true
 <table class="mofa-dl mofa-rings">
 <thead><tr><th>Ring</th><th>Version</th><th>Date</th><th>Download</th></tr></thead>
 <tbody>
-<tr><td><a id="pkg-other-rolling-out" class="pkg-anchor" data-label="Rolling Out"></a><img src="/images/2025/OneDrive.webp" alt="" loading="lazy" /><b>Rolling Out</b><span class="sub">Purpose not documented by Microsoft. Has carried the next Production build before Production itself moved to it.</span></td><td><code>26.213.1101.0008</code></td><td title="Released to the Production ring on this date, per Microsoft&#x27;s release notes">November 21, 2026</td><td><a class="mofa-chip" href="https://oneclient.sfx.ms/Mac/Installers/26.213.1101.0008/universal/OneDrive.pkg">Download<span class="ext"> .pkg</span></a></td></tr>
+<tr><td><a id="pkg-other-rolling-out" class="pkg-anchor" data-label="Rolling Out"></a><img src="/images/2025/OneDrive.webp" alt="" loading="lazy" /><b>Rolling Out</b><span class="sub">Purpose not documented by Microsoft. Has carried the next Production build before Production itself moved to it.</span></td><td><code>26.218.1108.0006</code></td><td><span class="built" title="Microsoft lists no release date for this ring. This is when Microsoft uploaded this package to its CDN. Built November 8, 2026 per the version number.">Published December 2, 2026</span></td><td><a class="mofa-chip" href="https://oneclient.sfx.ms/Mac/Installers/26.218.1108.0006/universal/OneDrive.pkg">Download<span class="ext"> .pkg</span></a><a class="mofa-chip outline" href="https://oneclient.sfx.ms/Mac/Installers/26.218.1108.0006/OneDrive.pkg" title="Intel-only package">Intel</a></td></tr>
 </tbody>
 </table>
 
@@ -113,7 +113,7 @@ packageOutline: true
 <tr><td><b>Deferred</b></td><td><code>5592663c4607e3e3501e794555823baba474a0720d375379222a64c7f1ab26db</code></td><td><code>—</code></td></tr>
 <tr><td><b>Upcoming Deferred</b></td><td><code>6bec86fc5df99dca303cc98849d67c95bc66ae514223c59ec9be790ea27936d1</code></td><td><code>17ad8b301b10a62ed7de994c9d54a904363cd03c</code></td></tr>
 <tr><td><b>Insider</b></td><td><code>ccc1ff5bcab3ce7a1d47d9e783f6766648a73cf4a15000bed28213745f91c363</code></td><td><code>—</code></td></tr>
-<tr><td><b>Official download</b></td><td><code>0dd6b1214e5964b9a637b542e8a3df4d4ea4430eb794dc7c830f67297e55d752</code></td><td><code>—</code></td></tr>
+<tr><td><b>Official download</b></td><td><code>4d7247e0ec87db428bc05fe111107a0265bfa6aa2294b42a4450956633056de3</code></td><td><code>—</code></td></tr>
 <tr><td><b>In-app updater</b></td><td><code>4d7247e0ec87db428bc05fe111107a0265bfa6aa2294b42a4450956633056de3</code></td><td><code>—</code></td></tr>
 <tr><td><b>MSIT Slow</b><span class="sub">Internal</span></td><td><code>34705b81345f91616e5a5feeacc0d5b2bd4e8c5fdd9068f8f4872edc3e276461</code></td><td><code>—</code></td></tr>
 <tr><td><b>MSIT Fast</b><span class="sub">Internal</span></td><td><code>2e0df8aaff1cb090adfd42ee6378966588bf91836c02ea85907ce51fe8c77340</code></td><td><code>—</code></td></tr>
@@ -128,7 +128,7 @@ packageOutline: true
 <tr><td><b>macOS 12.3 to 12.x</b><span class="sub">Older macOS</span></td><td><code>5588e51b86cf509d060a4412b299060e3aca10a2ab151e9b41685e92144a97b0</code></td><td><code>—</code></td></tr>
 <tr><td><b>macOS 13.0 to 14.3</b><span class="sub">Older macOS</span></td><td><code>c6ab02811eec5c678fdfc3ea8c65293c7a8d10f092896984696f67c40357f638</code></td><td><code>—</code></td></tr>
 <tr><td><b>macOS 14.4 to 14.x</b><span class="sub">Older macOS</span></td><td><code>cc0270130dc32cf92d27a52a145639a6cbbf0e88287a1b5603be4292af9da66a</code></td><td><code>—</code></td></tr>
-<tr><td><b>Rolling Out</b></td><td><code>bd70e9cb347c9954be4ab8db4131be8b5d211a7b697a2642f935f230fd71ec90</code></td><td><code>—</code></td></tr>
+<tr><td><b>Rolling Out</b></td><td><code>ccc1ff5bcab3ce7a1d47d9e783f6766648a73cf4a15000bed28213745f91c363</code></td><td><code>—</code></td></tr>
 </tbody>
 </table>
 
