@@ -12,7 +12,7 @@ outline: [2, 3]
   </div>
 </div>
 <div class="mofa-feed-meta">
-  <span class="mofa-feed-updated"><i></i>Updated December 11, 2026 12:11 AM EST</span>
+  <span class="mofa-feed-updated"><i></i>Updated December 11, 2026 05:47 PM EST</span>
   <span class="mofa-feed-source">Source: <a class="mofa-chip outline" href="https://learn.microsoft.com/en-us/officeupdates/teams-app-versioning" target="_blank" rel="noopener">Microsoft Teams app versioning</a></span>
   <span class="mofa-feed-raw">Raw feed:
     <a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/teams_update_history.xml" target="_blank" rel="noopener">XML</a><a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/teams_update_history.yaml" target="_blank" rel="noopener">YAML</a><a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/teams_update_history.json" target="_blank" rel="noopener">JSON</a>
@@ -29,9 +29,9 @@ Commercial and education tenants.
 
 The current Teams client for macOS (bundle ID `com.microsoft.teams2`). Each build links to its full installer package.
 
-**Latest:** `26304.1206.5384.1209` <span class='extra-small'>November 24, 2026</span>
+**Latest:** `26334.2006.5488.1498` <span class='extra-small'>December 10, 2026 (rolling out)</span>
 
-::: details Version history (73 builds)
+::: details Version history (74 builds)
 <table class="shrink-table">
   <thead>
     <tr>
@@ -43,6 +43,13 @@ The current Teams client for macOS (bundle ID `com.microsoft.teams2`). Each buil
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>2026</td>
+      <td>December 10 (rolling out)</td>
+      <td>26334.2006.5488.1498</td>
+      <td>2026.47.0-1.11-ha4765</td>
+      <td><a href="https://statics.teams.cdn.office.net/production-osx/26334.2006.5488.1498/MicrosoftTeams.pkg">Installer</a></td>
+    </tr>
     <tr>
       <td>2026</td>
       <td>November 24</td>
@@ -1797,7 +1804,7 @@ US Government tenants (GCC, GCC High and DoD). These clouds receive builds on th
 
 ### New Teams (GCC)
 
-**Latest:** `26304.1206.5384.1209` <span class='extra-small'>December 03, 2026 (rolling out)</span>
+**Latest:** `26304.1206.5384.1209` <span class='extra-small'>December 09, 2026</span>
 
 ::: details Version history (63 builds)
 <table class="shrink-table">
@@ -1813,7 +1820,7 @@ US Government tenants (GCC, GCC High and DoD). These clouds receive builds on th
   <tbody>
     <tr>
       <td>2026</td>
-      <td>December 03 (rolling out)</td>
+      <td>December 09</td>
       <td>26304.1206.5384.1209</td>
       <td>2026.42.0-1.9-h908c0</td>
       <td><a href="https://statics.teams.cdn.office.net/production-osx/26304.1206.5384.1209/MicrosoftTeams.pkg">Installer</a></td>
@@ -2258,7 +2265,7 @@ US Government tenants (GCC, GCC High and DoD). These clouds receive builds on th
 
 ### New Teams (GCCH)
 
-**Latest:** `26304.1206.5384.1209` <span class='extra-small'>December 03, 2026 (rolling out)</span>
+**Latest:** `26304.1206.5384.1209` <span class='extra-small'>December 09, 2026</span>
 
 ::: details Version history (69 builds)
 <table class="shrink-table">
@@ -2274,7 +2281,7 @@ US Government tenants (GCC, GCC High and DoD). These clouds receive builds on th
   <tbody>
     <tr>
       <td>2026</td>
-      <td>December 03 (rolling out)</td>
+      <td>December 09</td>
       <td>26304.1206.5384.1209</td>
       <td>2026.42.0-1.9-h908c0</td>
       <td><a href="https://statics.teams.cdn.office.net/production-osx/26304.1206.5384.1209/MicrosoftTeams.pkg">Installer</a></td>
@@ -2761,7 +2768,7 @@ US Government tenants (GCC, GCC High and DoD). These clouds receive builds on th
 
 ### New Teams (DoD)
 
-**Latest:** `26304.1206.5384.1209` <span class='extra-small'>December 03, 2026 (rolling out)</span>
+**Latest:** `26304.1206.5384.1209` <span class='extra-small'>December 09, 2026</span>
 
 ::: details Version history (68 builds)
 <table class="shrink-table">
@@ -2777,7 +2784,7 @@ US Government tenants (GCC, GCC High and DoD). These clouds receive builds on th
   <tbody>
     <tr>
       <td>2026</td>
-      <td>December 03 (rolling out)</td>
+      <td>December 09</td>
       <td>26304.1206.5384.1209</td>
       <td>2026.42.0-1.9-h908c0</td>
       <td><a href="https://statics.teams.cdn.office.net/production-osx/26304.1206.5384.1209/MicrosoftTeams.pkg">Installer</a></td>
