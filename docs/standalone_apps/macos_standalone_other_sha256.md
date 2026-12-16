@@ -13,7 +13,7 @@ packageOutline: true
   </div>
 </div>
 <div class="mofa-feed-meta">
-  <span class="mofa-feed-updated"><i></i>Updated December 15, 2026 01:06 AM EST</span>
+  <span class="mofa-feed-updated"><i></i>Updated December 15, 2026 09:20 PM EST</span>
   <span class="mofa-feed-raw">Raw feed:
     <a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/macos_other_latest.xml" target="_blank" rel="noopener">XML</a><a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/macos_other_latest.yaml" target="_blank" rel="noopener">YAML</a><a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/macos_other_latest.json" target="_blank" rel="noopener">JSON</a>
   </span>
@@ -31,7 +31,7 @@ packageOutline: true
 | <a id="pkg-azure-functions-core-tools" class="pkg-anchor" data-label="Azure Functions Core Tools"></a>**Azure Functions Core Tools** | <a href="https://github.com/Azure/azure-functions-core-tools/releases/download/4.17.0/Azure.Functions.Cli.osx-arm64.4.17.0.zip"><img src="/images/2025/Azure.png" alt="Download Image" width="80"></a> | `b5b4aa59baeddeb8b624fe604c0044134da88fcbeea6f13b1ae9109c879b1920` |
 | <a id="pkg-azure-developer-cli-azd" class="pkg-anchor" data-label="Azure Developer CLI (azd)"></a>**Azure Developer CLI (azd)** | <a href="https://github.com/Azure/azure-dev/releases/download/azd-ext-azure-ai-agents_1.3.1/azure-ai-agents-darwin-arm64.zip"><img src="/images/2025/Azure.png" alt="Download Image" width="80"></a> | `ce085e5526558095dd493c48d8abf2d80d365170084fdcd2523786adeb491487` |
 | <a id="pkg-azcopy" class="pkg-anchor" data-label="AzCopy"></a>**AzCopy** | <a href="https://github.com/Azure/azure-storage-azcopy/releases/download/v10.34.2/azcopy_darwin_arm64_10.34.2.zip"><img src="/images/2025/Azure.png" alt="Download Image" width="80"></a> | `f00e3e51ac85ea260f7f1765904acdeff7e9ce0d14495fe619389ef697b69ae8` |
-| <a id="pkg-bicep-cli" class="pkg-anchor" data-label="Bicep CLI"></a>**Bicep CLI** | <a href="https://github.com/Azure/bicep/releases/download/v0.49.2/bicep-osx-arm64"><img src="/images/2025/Bicep.png" alt="Download Image" width="80"></a> | `8ae74a6cf9cbba0cb220c40cf0e955f98d59df950afab07c21b7bcb78c9c5d68` |
+| <a id="pkg-bicep-cli" class="pkg-anchor" data-label="Bicep CLI"></a>**Bicep CLI** | <a href="https://github.com/Azure/bicep/releases/download/v0.50.24/bicep-osx-arm64"><img src="/images/2025/Bicep.png" alt="Download Image" width="80"></a> | `73ad379452de172d53c552efd2c5352bd544fe375c03c4d76e38729646e4cd71` |
 
 <div class="mofa-related"><span>Related</span><a class="mofa-chip outline" href="/standalone_apps/macos_standalone_other_readme">Other Microsoft apps</a><a class="mofa-chip outline" href="/standalone_apps/standalone_sha256_hashes_en">SHA256 hashes</a><a class="mofa-chip outline" href="/standalone_apps/standalone_raw_feeds_en">Raw feeds</a></div>
 
