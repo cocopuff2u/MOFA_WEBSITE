@@ -13,7 +13,7 @@ packageOutline: true
   </div>
 </div>
 <div class="mofa-feed-meta">
-  <span class="mofa-feed-updated"><i></i>Updated December 17, 2026 11:14 AM EST</span>
+  <span class="mofa-feed-updated"><i></i>Updated December 17, 2026 03:54 PM EST</span>
   <span class="mofa-feed-raw">Raw feed:
     <a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/macos_standalone_latest.xml" target="_blank" rel="noopener">XML</a><a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/macos_standalone_latest.yaml" target="_blank" rel="noopener">YAML</a><a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/macos_standalone_latest.json" target="_blank" rel="noopener">JSON</a>
   </span>
@@ -42,7 +42,7 @@ packageOutline: true
 | <a id="pkg-visual-studio-code" class="pkg-anchor" data-label="Visual Studio Code"></a>**Visual Studio Code Standalone Installer** | <a href="https://code.visualstudio.com/sha/download?build=stable&os=darwin-universal-dmg"><img src="/images/2021/Code.webp" alt="Download Image" width="60"></a> | `ad19ec8d7c7111b3b4b67e8baf25e0abb73b13db` |
 | <a id="pkg-microsoft-365-copilot" class="pkg-anchor" data-label="Microsoft 365 Copilot"></a>**Microsoft 365 Copilot** | <a href="https://go.microsoft.com/fwlink/?linkid=2325438"><img src="/images/2025/Copilot.webp" alt="Download Image" width="60"></a> | `39ce117f7bace2c7905c985a1fcf9503725b7543` |
 | <a id="pkg-copilot-app" class="pkg-anchor" data-label="Copilot App"></a>**Microsoft Copilot** <sup>_(Copilot App)_</sup> | <a href="https://go.microsoft.com/fwlink/?linkid=2325114"><img src="/images/2026/Copilot_App.webp" alt="Download Image" width="60"></a> | `e7dda4f00cdbb2cff7206268a5979a2bcd698de8` |
-| <a id="pkg-autoupdate" class="pkg-anchor" data-label="AutoUpdate"></a>**AutoUpdate Standalone Installer** | <a href="https://go.microsoft.com/fwlink/?linkid=830196"><img src="/images/2019/AutoUpdate.webp" alt="Download Image" width="60"></a> | `8076247fccb0d1ea6086c28772417f0b26caa069` |
+| <a id="pkg-autoupdate" class="pkg-anchor" data-label="AutoUpdate"></a>**AutoUpdate Standalone Installer** | <a href="https://go.microsoft.com/fwlink/?linkid=830196"><img src="/images/2019/AutoUpdate.webp" alt="Download Image" width="60"></a> | `N/A` |
 | <a id="pkg-licensing-helper" class="pkg-anchor" data-label="Licensing Helper"></a>**Licensing Helper Tool Installer** | <a href="https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_OfficeLicensingHelper_16.115.26120713_Updater.pkg"><img src="/images/pkg-icon.png" alt="Download Image" width="60"></a> | `c9fb97521016e716f38a2f5b3c8bf4fd6accad25` |
 | <a id="pkg-quick-assist" class="pkg-anchor" data-label="Quick Assist"></a>**Quick Assist Installer** | <a href="https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_Quick_Assist_1.0.2510032_updater.pkg"><img src="/images/quickassist.png" alt="Download Image" width="60"></a> | `d1a7b8628817f73133f9508b3f1321b50af93d69` |
 | <a id="pkg-remote-help" class="pkg-anchor" data-label="Remote Help"></a>**Remote Help Installer** | <a href="https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_Remote_Help_1.0.2606021_updater.pkg"><img src="/images/remotehelp.png" alt="Download Image" width="60"></a> | `e0eac5ea2530f0d479ccb3e7d45f3c59d78bff64` |
