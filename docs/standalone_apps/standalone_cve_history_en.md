@@ -12,7 +12,7 @@ outline: [2, 3]
   </div>
 </div>
 <div class="mofa-feed-meta">
-  <span class="mofa-feed-updated"><i></i>Updated December 16, 2026 09:04 PM EST</span>
+  <span class="mofa-feed-updated"><i></i>Updated December 17, 2026 04:12 AM EST</span>
   <span class="mofa-feed-source">Source: <a class="mofa-chip outline" href="https://learn.microsoft.com/en-us/officeupdates/release-notes-office-for-mac" target="_blank" rel="noopener">Office release notes</a><a class="mofa-chip outline" href="https://msrc.microsoft.com/update-guide" target="_blank" rel="noopener">MSRC</a></span>
   <span class="mofa-feed-raw">Raw feed:
     <a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/mac_standalone_cve_history.xml" target="_blank" rel="noopener">XML</a><a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/mac_standalone_cve_history.yaml" target="_blank" rel="noopener">YAML</a><a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/mac_standalone_cve_history.json" target="_blank" rel="noopener">JSON</a>
@@ -24,21 +24,221 @@ outline: [2, 3]
 <div class="mofa-legend"><span class="mofa-legend-item"><b><Badge type="danger" text="Critical" /></b>exploitable with no user interaction</span><span class="mofa-legend-item"><b><Badge type="warning" text="Important" /></b>needs user action to exploit</span><span class="mofa-legend-item"><b><Badge type="danger" text="Exploited" /></b>actively exploited per Microsoft</span></div>
 
 ::: tip At a glance (2026)
-**539 CVEs** across 11 security releases
+**729 CVEs** across 12 security releases
 
 | Application | CVEs | Critical |
 |-------------|------|----------|
-| <span class="app-tag app-excel">Excel</span> | 227 | 0 |
-| <span class="app-tag app-word">Word</span> | 145 | 0 |
-| <span class="app-tag app-office-suite">Office Suite</span> | 140 | 0 |
-| <span class="app-tag app-powerpoint">PowerPoint</span> | 22 | 0 |
-| <span class="app-tag app-outlook">Outlook</span> | 3 | 0 |
-| <span class="app-tag app-onenote">OneNote</span> | 2 | 0 |
+| <span class="app-tag app-excel">Excel</span> | 340 | 0 |
+| <span class="app-tag app-word">Word</span> | 193 | 0 |
+| <span class="app-tag app-office-suite">Office Suite</span> | 157 | 0 |
+| <span class="app-tag app-powerpoint">PowerPoint</span> | 30 | 0 |
+| <span class="app-tag app-outlook">Outlook</span> | 5 | 0 |
+| <span class="app-tag app-onenote">OneNote</span> | 3 | 0 |
+| <span class="app-tag app-publisher">Publisher</span> | 1 | 0 |
 :::
 
-## <span class="year-title">2026</span> <span class="year-meta ignore-header">11 security releases · 539 CVEs</span> {#year-2026}
+## <span class="year-title">2026</span> <span class="year-meta ignore-header">12 security releases · 729 CVEs</span> {#year-2026}
 
 <span class="extra-small">38 other releases this year had no security fixes.</span>
+
+### 16.118 (Build 26121439)
+
+<span class="extra-small">**December 16, 2026** · 190 CVEs · <span class="app-tag app-excel">Excel</span> 113 <span class="app-tag app-word">Word</span> 48 <span class="app-tag app-office-suite">Office Suite</span> 17 <span class="app-tag app-powerpoint">PowerPoint</span> 8 <span class="app-tag app-outlook">Outlook</span> 2 <span class="app-tag app-onenote">OneNote</span> 1 <span class="app-tag app-publisher">Publisher</span> 1</span>
+
+::: details View 190 CVEs
+| CVE | Application | Severity | Impact |
+|-----|-------------|----------|--------|
+| [CVE-2026-122599](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122599) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-122613](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122613) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-122618](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122618) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-122637](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122637) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-122753](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122753) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-122940](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122940) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-122960](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122960) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-124139](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124139) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-124208](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124208) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-125150](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125150) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-125153](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125153) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-125156](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125156) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-125555](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125555) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-126513](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126513) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-128158](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128158) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-129208](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129208) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-129209](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129209) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-129210](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129210) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-129211](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129211) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-129212](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129212) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-129214](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129214) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-129216](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129216) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130096](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130096) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130099](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130099) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130102](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130102) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130115](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130115) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130116](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130116) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130118](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130118) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130119](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130119) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130122](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130122) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130123](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130123) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130124](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130124) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130125](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130125) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130126](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130126) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130129](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130129) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130137](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130137) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130138](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130138) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130144](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130144) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130146](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130146) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130181](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130181) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130183](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130183) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130185](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130185) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130186](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130186) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130187](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130187) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130188](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130188) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130190](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130190) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130193](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130193) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130194](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130194) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130198](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130198) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130204](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130204) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130205](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130205) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130209](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130209) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130210](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130210) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130211](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130211) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130213](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130213) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130214](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130214) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130215](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130215) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130216](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130216) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130217](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130217) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130219](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130219) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130220](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130220) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130224](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130224) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130226](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130226) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130229](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130229) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130230](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130230) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130231](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130231) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130239](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130239) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130241](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130241) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130247](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130247) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130248](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130248) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130249](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130249) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130251](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130251) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130254](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130254) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130255](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130255) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130256](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130256) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130258](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130258) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130259](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130259) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130260](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130260) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130261](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130261) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130262](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130262) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130264](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130264) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130265](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130265) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130266](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130266) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130267](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130267) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130268](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130268) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130269](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130269) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130270](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130270) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130272](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130272) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130275](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130275) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130276](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130276) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130277](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130277) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130278](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130278) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130280](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130280) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130281](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130281) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130283](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130283) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130284](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130284) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130285](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130285) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130287](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130287) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130289](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130289) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130291](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130291) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-130296](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130296) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-131661](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131661) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-131662](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131662) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-133374](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133374) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-133375](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133375) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-135334](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135334) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-135335](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135335) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-135336](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135336) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-135344](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135344) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-141582](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141582) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-141586](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141586) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-141660](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141660) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-97761](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97761) | <span class="app-tag app-excel">Excel</span> | N/A | N/A |
+| [CVE-2026-116924](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116924) | <span class="app-tag app-office-suite">Office Suite</span> | N/A | N/A |
+| [CVE-2026-119994](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119994) | <span class="app-tag app-office-suite">Office Suite</span> | N/A | N/A |
+| [CVE-2026-124181](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124181) | <span class="app-tag app-office-suite">Office Suite</span> | N/A | N/A |
+| [CVE-2026-130135](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130135) | <span class="app-tag app-office-suite">Office Suite</span> | N/A | N/A |
+| [CVE-2026-130313](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130313) | <span class="app-tag app-office-suite">Office Suite</span> | N/A | N/A |
+| [CVE-2026-130314](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130314) | <span class="app-tag app-office-suite">Office Suite</span> | N/A | N/A |
+| [CVE-2026-130316](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130316) | <span class="app-tag app-office-suite">Office Suite</span> | N/A | N/A |
+| [CVE-2026-141575](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141575) | <span class="app-tag app-office-suite">Office Suite</span> | N/A | N/A |
+| [CVE-2026-141576](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141576) | <span class="app-tag app-office-suite">Office Suite</span> | N/A | N/A |
+| [CVE-2026-141577](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141577) | <span class="app-tag app-office-suite">Office Suite</span> | N/A | N/A |
+| [CVE-2026-141578](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141578) | <span class="app-tag app-office-suite">Office Suite</span> | N/A | N/A |
+| [CVE-2026-141579](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141579) | <span class="app-tag app-office-suite">Office Suite</span> | N/A | N/A |
+| [CVE-2026-141580](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141580) | <span class="app-tag app-office-suite">Office Suite</span> | N/A | N/A |
+| [CVE-2026-141584](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141584) | <span class="app-tag app-office-suite">Office Suite</span> | N/A | N/A |
+| [CVE-2026-141663](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141663) | <span class="app-tag app-office-suite">Office Suite</span> | N/A | N/A |
+| [CVE-2026-141671](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141671) | <span class="app-tag app-office-suite">Office Suite</span> | N/A | N/A |
+| [CVE-2026-141672](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141672) | <span class="app-tag app-office-suite">Office Suite</span> | N/A | N/A |
+| [CVE-2026-130104](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130104) | <span class="app-tag app-onenote">OneNote</span> | N/A | N/A |
+| [CVE-2026-130100](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130100) | <span class="app-tag app-outlook">Outlook</span> | N/A | N/A |
+| [CVE-2026-135342](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135342) | <span class="app-tag app-outlook">Outlook</span> | N/A | N/A |
+| [CVE-2026-130109](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130109) | <span class="app-tag app-powerpoint">PowerPoint</span> | N/A | N/A |
+| [CVE-2026-130133](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130133) | <span class="app-tag app-powerpoint">PowerPoint</span> | N/A | N/A |
+| [CVE-2026-130143](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130143) | <span class="app-tag app-powerpoint">PowerPoint</span> | N/A | N/A |
+| [CVE-2026-130293](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130293) | <span class="app-tag app-powerpoint">PowerPoint</span> | N/A | N/A |
+| [CVE-2026-135338](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135338) | <span class="app-tag app-powerpoint">PowerPoint</span> | N/A | N/A |
+| [CVE-2026-141659](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141659) | <span class="app-tag app-powerpoint">PowerPoint</span> | N/A | N/A |
+| [CVE-2026-141662](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141662) | <span class="app-tag app-powerpoint">PowerPoint</span> | N/A | N/A |
+| [CVE-2026-141665](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141665) | <span class="app-tag app-powerpoint">PowerPoint</span> | N/A | N/A |
+| [CVE-2026-131660](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131660) | <span class="app-tag app-publisher">Publisher</span> | N/A | N/A |
+| [CVE-2026-129191](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129191) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-129205](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129205) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-129207](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129207) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-129215](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129215) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130097](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130097) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130101](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130101) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130103](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130103) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130105](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130105) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130107](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130107) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130108](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130108) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130110](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130110) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130111](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130111) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130113](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130113) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130114](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130114) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130127](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130127) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130131](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130131) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130136](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130136) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130142](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130142) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130145](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130145) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130182](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130182) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130189](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130189) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130202](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130202) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130207](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130207) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130222](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130222) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130225](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130225) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130227](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130227) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130232](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130232) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130238](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130238) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130240](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130240) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130244](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130244) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130245](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130245) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130246](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130246) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130252](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130252) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130253](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130253) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130257](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130257) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130271](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130271) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130274](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130274) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130279](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130279) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130282](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130282) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-130286](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130286) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-131659](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131659) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-135339](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135339) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-135340](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135340) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-135341](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135341) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-135343](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135343) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-141649](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141649) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-141664](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141664) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+| [CVE-2026-145706](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145706) | <span class="app-tag app-word">Word</span> | N/A | N/A |
+:::
 
 ### 16.115 (Build 26110837)
 
