@@ -13,7 +13,7 @@ packageOutline: true
   </div>
 </div>
 <div class="mofa-feed-meta">
-  <span class="mofa-feed-updated"><i></i>Updated December 25, 2026 12:01 PM EST</span>
+  <span class="mofa-feed-updated"><i></i>Updated December 25, 2026 04:51 PM EST</span>
   <span class="mofa-feed-source">Source: <a class="mofa-chip outline" href="https://support.microsoft.com/en-us/office/onedrive-release-notes-845dcf18-f921-435e-bf28-4e24b95e5fc0#OSVersion=Mac" target="_blank" rel="noopener">Release notes</a><a class="mofa-chip outline" href="https://learn.microsoft.com/en-us/sharepoint/sync-client-update-process" target="_blank" rel="noopener">How rings work</a></span>
   <span class="mofa-feed-raw">Raw feed:
     <a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/macos_standalone_onedrive_all.xml" target="_blank" rel="noopener">XML</a><a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/macos_standalone_onedrive_all.yaml" target="_blank" rel="noopener">YAML</a><a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/macos_standalone_onedrive_all.json" target="_blank" rel="noopener">JSON</a>
@@ -54,7 +54,7 @@ packageOutline: true
 <thead><tr><th>Ring</th><th>Version</th><th>Date</th><th>Download</th></tr></thead>
 <tbody>
 <tr><td><a id="pkg-internal-msit-slow" class="pkg-anchor" data-label="MSIT Slow"></a><img src="/images/2025/OneDrive.webp" alt="" loading="lazy" /><b>MSIT Slow</b><span class="sub">Microsoft's own IT ring, ahead of Insider.</span></td><td><code>26.238.1206.0001</code></td><td><span class="built" title="Microsoft lists no release date for this ring. This is when Microsoft uploaded this package to its CDN. Built December 6, 2026 per the version number.">Published December 7, 2026</span></td><td><a class="mofa-chip" href="https://oneclient.sfx.ms/Mac/Installers/26.238.1206.0001/universal/OneDrive.pkg">Download<span class="ext"> .pkg</span></a><a class="mofa-chip outline" href="https://oneclient.sfx.ms/Mac/Installers/26.238.1206.0001/OneDrive.pkg" title="Intel-only package">Intel</a></td></tr>
-<tr><td><a id="pkg-internal-msit-fast" class="pkg-anchor" data-label="MSIT Fast"></a><img src="/images/2025/OneDrive.webp" alt="" loading="lazy" /><b>MSIT Fast</b><span class="sub">Microsoft's earliest ring. Builds land here first.</span></td><td><code>26.251.1223.0001</code></td><td><span class="built" title="Microsoft lists no release date for this ring. This is when Microsoft uploaded this package to its CDN. Built December 23, 2026 per the version number.">Published December 24, 2026</span></td><td><a class="mofa-chip" href="https://oneclient.sfx.ms/Mac/Installers/26.251.1223.0001/universal/OneDrive.pkg">Download<span class="ext"> .pkg</span></a><a class="mofa-chip outline" href="https://oneclient.sfx.ms/Mac/Installers/26.251.1223.0001/OneDrive.pkg" title="Intel-only package">Intel</a></td></tr>
+<tr><td><a id="pkg-internal-msit-fast" class="pkg-anchor" data-label="MSIT Fast"></a><img src="/images/2025/OneDrive.webp" alt="" loading="lazy" /><b>MSIT Fast</b><span class="sub">Microsoft's earliest ring. Builds land here first.</span></td><td><code>26.252.1224.0001</code></td><td><span class="built" title="Microsoft lists no release date for this ring. This is when Microsoft uploaded this package to its CDN. Built December 24, 2026 per the version number.">Published December 25, 2026</span></td><td><a class="mofa-chip" href="https://oneclient.sfx.ms/Mac/Installers/26.252.1224.0001/universal/OneDrive.pkg">Download<span class="ext"> .pkg</span></a><a class="mofa-chip outline" href="https://oneclient.sfx.ms/Mac/Installers/26.252.1224.0001/OneDrive.pkg" title="Intel-only package">Intel</a></td></tr>
 </tbody>
 </table>
 
@@ -114,7 +114,7 @@ packageOutline: true
 <tr><td><b>Official download</b></td><td><code>4d7247e0ec87db428bc05fe111107a0265bfa6aa2294b42a4450956633056de3</code></td><td><code>—</code></td></tr>
 <tr><td><b>In-app updater</b></td><td><code>34705b81345f91616e5a5feeacc0d5b2bd4e8c5fdd9068f8f4872edc3e276461</code></td><td><code>—</code></td></tr>
 <tr><td><b>MSIT Slow</b><span class="sub">Internal</span></td><td><code>3f91e7bfab40bc62e2ac5dd113f9b6431ee2b3edb0c756ef76a9f3ea88efdb29</code></td><td><code>—</code></td></tr>
-<tr><td><b>MSIT Fast</b><span class="sub">Internal</span></td><td><code>2ffd75cd126e050ce1ade5ea94380ffaa216c462b7151c900b55044296df4e17</code></td><td><code>—</code></td></tr>
+<tr><td><b>MSIT Fast</b><span class="sub">Internal</span></td><td><code>eeeb03e4102a25b001b95ccaf990c1ae1dc4fcbc9ab17de6b85e1f5c667ce053</code></td><td><code>—</code></td></tr>
 <tr><td><b>Production</b><span class="sub">Standalone updater</span></td><td><code>34705b81345f91616e5a5feeacc0d5b2bd4e8c5fdd9068f8f4872edc3e276461</code></td><td><code>—</code></td></tr>
 <tr><td><b>Deferred</b><span class="sub">Standalone updater</span></td><td><code>5592663c4607e3e3501e794555823baba474a0720d375379222a64c7f1ab26db</code></td><td><code>—</code></td></tr>
 <tr><td><b>Insider</b><span class="sub">Standalone updater</span></td><td><code>34705b81345f91616e5a5feeacc0d5b2bd4e8c5fdd9068f8f4872edc3e276461</code></td><td><code>—</code></td></tr>
