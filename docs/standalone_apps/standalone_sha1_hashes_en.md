@@ -13,7 +13,7 @@ packageOutline: true
   </div>
 </div>
 <div class="mofa-feed-meta">
-  <span class="mofa-feed-updated"><i></i>Updated December 31, 2026 06:53 AM EST</span>
+  <span class="mofa-feed-updated"><i></i>Updated December 31, 2026 02:27 PM EST</span>
   <span class="mofa-feed-raw">Raw feed:
     <a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/macos_standalone_latest.xml" target="_blank" rel="noopener">XML</a><a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/macos_standalone_latest.yaml" target="_blank" rel="noopener">YAML</a><a class="mofa-chip" href="https://github.com/cocopuff2u/MOFA/blob/main/latest_raw_files/macos_standalone_latest.json" target="_blank" rel="noopener">JSON</a>
   </span>
@@ -23,8 +23,8 @@ packageOutline: true
 
 | **Product Package** | **Link** | **<img src="/images/sha-256.png" alt="image" width="20" style="vertical-align: middle; display: inline-block;" /> SHA1 Hash <img src="/images/sha-256.png" alt="image" width="20" style="vertical-align: middle; display: inline-block;" />** |
 |----------------------|-----------------|------------|
-| <a id="pkg-office-suite" class="pkg-anchor" data-label="Office Suite"></a>**Microsoft** (365/2021/2024) **Office Suite Installer** | <a href="https://go.microsoft.com/fwlink/?linkid=525133"><img src="/images/Office_Suite.webp" alt="Download Image" width="60"></a> | `0ea242c9cd9db7a498eebf9c9dfbc84e1db2395e` |
-| <a id="pkg-businesspro-suite" class="pkg-anchor" data-label="BusinessPro Suite"></a>**Microsoft** (365/2021/2024) **BusinessPro Suite Installer** | <a href="https://go.microsoft.com/fwlink/?linkid=2009112"><img src="/images/Office_Suite.webp" alt="Download Image" width="60"></a> | `e3d055b98c233bcb29c5c2112cf4e4abb5cf82f8` |
+| <a id="pkg-office-suite" class="pkg-anchor" data-label="Office Suite"></a>**Microsoft** (365/2021/2024) **Office Suite Installer** | <a href="https://go.microsoft.com/fwlink/?linkid=525133"><img src="/images/Office_Suite.webp" alt="Download Image" width="60"></a> | `4e41704a22a77e50b2e616707d1e67af89511dcb` |
+| <a id="pkg-businesspro-suite" class="pkg-anchor" data-label="BusinessPro Suite"></a>**Microsoft** (365/2021/2024) **BusinessPro Suite Installer** | <a href="https://go.microsoft.com/fwlink/?linkid=2009112"><img src="/images/Office_Suite.webp" alt="Download Image" width="60"></a> | `d47e9b576231ab92a5954ccd25fa108d5ec458ec` |
 | <a id="pkg-word" class="pkg-anchor" data-label="Word"></a>**Word** (365/2021/2024) **Standalone Installer** | <a href="https://go.microsoft.com/fwlink/?linkid=525134"><img src="/images/2025/Word.webp" alt="Download Image" width="60"></a> | `4c14c61d0df954aae06f65fd9194fc928cdcb2b4` |
 | <a id="pkg-excel" class="pkg-anchor" data-label="Excel"></a>**Excel** (365/2021/2024) **Standalone Installer** | <a href="https://go.microsoft.com/fwlink/?linkid=525135"><img src="/images/2025/Excel.webp" alt="Download Image" width="60"></a> | `5e4426b354e33bdef19fab980017fc0532ae8a56` |
 | <a id="pkg-powerpoint" class="pkg-anchor" data-label="PowerPoint"></a>**PowerPoint** (365/2021/2024) **Standalone Installer** | <a href="https://go.microsoft.com/fwlink/?linkid=525136"><img src="/images/2025/PowerPoint.webp" alt="Download Image" width="60"></a> | `b058c1999029b2452d2c1dd0c73892041c5652b1` |
